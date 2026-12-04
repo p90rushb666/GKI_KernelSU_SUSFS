@@ -232,19 +232,6 @@ jobs:
           flavor: ${{ inputs.root_flavor }}
           commit: ${{ inputs.root_commit }}
 
-      - name: Fix selinux_state compat probe
-        # security.h still declares struct selinux_state on 6.4+, but
-        # avc_has_perm() dropped the argument, so the probe over-credits the tree
-        # and the call gets a bogus first parameter.
-        if: inputs.root_flavor == 'sukisu-ultra'
-        shell: bash
-        working-directory: ${{ github.workspace }}/kernel
-        run: |
-          set -euo pipefail
-          python3 "${{ github.workspace }}/.github/scripts/ksu_fix_selinux_state_probe.py" --src SukiSU-Ultra
-          grep -q "avc_has_perm() lost its struct selinux_state" \
-            SukiSU-Ultra/kernel/kbuild-config/compat.mk
-
       - name: Hide the built-in module from sysfs
         # block_modules is registered with perm 0440, and a non-zero perm makes
         # the kernel create /sys/module/kernelsu for this built-in module - a
