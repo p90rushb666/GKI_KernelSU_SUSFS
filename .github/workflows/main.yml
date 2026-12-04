@@ -318,7 +318,11 @@ jobs:
                         # 2026-12-01: f98f082 -> 27dd26e1 (gki-android15-6.6)
             #   b41077f9 kernel: sus_path: Fix wrong logic for isolated process
             #   27dd26e1 KernelSU: Sync with upstream
-            [susfs_commit_android15_6_6]="27dd26e169d1ccec7b4d48bb2d157aaa90bb18a5"
+                        # 2026-12-04: 27dd26e1 -> 4f030429 (3 commits)
+            #   76117ca5 selinux_hide: store and compare type_value in SUS_TY
+            #   e6602e4a KernelSU: Sync with upstream
+            #   4f030429 selinux_hide: optimize susfs_av_rule_hash()
+            [susfs_commit_android15_6_6]="4f030429"
             [susfs_commit_android16_6_12]="9b0b13f069673b9b07b713a5c66977de4d62b175"
           )
 
