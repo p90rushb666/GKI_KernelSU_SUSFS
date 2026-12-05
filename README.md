@@ -21,7 +21,7 @@
 |---|---|
 | 内核 KSU 版本 | `35134`（`dmesg \| grep 'welcome to KernelSU'` 可查） |
 | 上游提交 | `ff3502b`（SukiSU-Nova `builtin` 分支，2026-12-01） |
-| 内核版本串 | `6.6.118-android15-8-gf72a02f47f4-abogki551678766-4k`（与原厂**一字不差**） |
+| 内核版本串 | `6.6.118-android15-8-gf72a02f47f4b-abogki551678766-4k`（与原厂**一字不差**） |
 | SUSFS | `27dd26e1`（v2.4.0，`gki-android15-6.6`，2026-11-28） |
 | BBG | `48d9fde`（已修 `su` / `ksu` 域识别） |
 | NoMount | 跟随上游 `dev` 分支（构建时解析并记录实际 SHA） |
@@ -170,7 +170,7 @@ su -c "cat /sys/block/zram0/comp_algorithm"    # 应为 [lzo-rle]
 | `kernel_build_version` | `6.6.x-android15` |
 | `os_patch_level` | `118` |
 | `page_size` | `4k` |
-| `brand_name` | `gf72a02f47f4-abogki551678766-4k` |
+| `brand_name` | `gf72a02f47f4b-abogki551678766-4k` |
 | `keep_kmi` | `true` |
 | `commit_mode` | `verified` |
 | `root_flavor` | `SukiSU-Ultra` |
