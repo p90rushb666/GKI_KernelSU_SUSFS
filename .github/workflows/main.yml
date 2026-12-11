@@ -264,7 +264,7 @@ jobs:
           # itself and calls the susfs_def.h no_su API -> OK on tips. Note the
           # repo's default branch (main, b8bd4b6c) is used only for SUSFS-off
           # builds, which resolve it at run time rather than from this pin.
-          PIN_SUKISU_ULTRA="ff3502b14d701d4151d8d77caa8360ceca1a1967"
+          PIN_SUKISU_ULTRA="de36302d37bd49797f6aa5a975855473637e283a"
           # FinaSU: susfs-integrated fork of the tiann restructure; pin tracks
           # the susfs4ksu v2.3 ABI era its supercall dispatch is written against.
           # master tip 06d71e8a (2026-11-16).
