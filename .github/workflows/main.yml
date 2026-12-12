@@ -260,11 +260,11 @@ jobs:
           # 14-6.1) fs patches reference `fake_state` and will fail to link with
           # latest BakaSU; 6.6/6.12/6.18 are unaffected. Watch those 5 families.
           PIN_BAKASU="7b65bde0710b5e7c6f755545cb15a4abd417f3a8"
-          # SukiSU-Ultra: builtin tip (844782f, 2026-11-28); upstream renamed builtin-new -> builtin
+          # SukiSU-Ultra: builtin tip (5803ed4, 2026-12-12, UID policy snapshots); upstream renamed builtin-new -> builtin
           # itself and calls the susfs_def.h no_su API -> OK on tips. Note the
           # repo's default branch (main, b8bd4b6c) is used only for SUSFS-off
           # builds, which resolve it at run time rather than from this pin.
-          PIN_SUKISU_ULTRA="de36302d37bd49797f6aa5a975855473637e283a"
+          PIN_SUKISU_ULTRA="5803ed42d1076c18fd4a9a2f8affa24a5fd0876a"
           # FinaSU: susfs-integrated fork of the tiann restructure; pin tracks
           # the susfs4ksu v2.3 ABI era its supercall dispatch is written against.
           # master tip 06d71e8a (2026-11-16).
