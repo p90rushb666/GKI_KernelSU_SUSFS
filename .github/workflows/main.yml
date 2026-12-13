@@ -335,9 +335,12 @@ jobs:
             fi
           }
 
-          # NoMount (pinned in verified mode, else dev tip)
-          # NoMount always tracks the dev tip - never pinned, in either mode.
-          emit nomount_commit "$(resolve_sha https://github.com/maxsteeel/nomount.git refs/heads/dev)"
+          # NoMount: pinned to the last commit that builds in-tree.
+          # dev tip 5cec58b8 fails to compile: nomount.c:2676 declares
+          # 'mod_kobj_parent_backup' outside #ifdef MODULE but only uses it
+          # inside, so an in-tree build (MODULE undefined) hits -Werror.
+          # Restore the dev-tip resolve after upstream guards that declaration.
+          emit nomount_commit "c747ad6ab1f3f08073e794ed7e3e797be716ff0d"
 
           # USB-Arsenal has no pin: the build clones its default branch, so the
           # tip resolved here is what the notes report. Only used for the notes,
