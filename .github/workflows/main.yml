@@ -322,7 +322,11 @@ jobs:
             #   76117ca5 selinux_hide: store and compare type_value in SUS_TY
             #   e6602e4a KernelSU: Sync with upstream
             #   4f030429 selinux_hide: optimize susfs_av_rule_hash()
-            [susfs_commit_android15_6_6]="d04eb3aea3afe4e56863b5e6d4cdc25eca935e3e"
+                        # 2026-12-14: d04eb3ae -> d7351e7b (1 commit)
+            #   d7351e7b kernel & KernelSU: Sync with upstream and update symbol list
+            #     + ksu_uid_policy_* / ksu_free_mark / ksu_fsnotify_group 等 UAPI 7 新符号进隐藏清单
+            #     - 移除 g / g_watch / get_user_arg_ptr / allowlist_mutex（改为源码改名，不再藏通用名）
+            [susfs_commit_android15_6_6]="d7351e7bafb92a4e4ada170c96311ddb7a9b1815"
             [susfs_commit_android16_6_12]="9b0b13f069673b9b07b713a5c66977de4d62b175"
           )
 
@@ -335,12 +339,11 @@ jobs:
             fi
           }
 
-          # NoMount: pinned to the last commit that builds in-tree.
-          # dev tip 5cec58b8 fails to compile: nomount.c:2676 declares
-          # 'mod_kobj_parent_backup' outside #ifdef MODULE but only uses it
-          # inside, so an in-tree build (MODULE undefined) hits -Werror.
-          # Restore the dev-tip resolve after upstream guards that declaration.
-          emit nomount_commit "c747ad6ab1f3f08073e794ed7e3e797be716ff0d"
+          # NoMount: pinned. The 5cec58b8 -Werror (mod_kobj_parent_backup
+          # declared outside #ifdef MODULE) is fixed upstream, but dev is a
+          # fast-moving branch (26 commits in two days, incl. a kernel/user
+          # payload protocol change), so we keep an explicit pin per release.
+          emit nomount_commit "d18aecb8105afc431638bc28e9cf7d7f67d7dafc"
 
           # USB-Arsenal has no pin: the build clones its default branch, so the
           # tip resolved here is what the notes report. Only used for the notes,
