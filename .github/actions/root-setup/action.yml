@@ -36,7 +36,7 @@ runs:
             manager="BakaSU Manager"
             ;;
           sukisu-ultra)
-            repo="https://git.zako.shirkneko.top:20004/shirkneko/SukiSU.git"
+            repo="https://git.nya.shirkneko.top:20003/shirkneko/SukiSU.git"
             directory="SukiSU-Ultra"
             manager="SukiSU-Ultra Manager"
             ;;

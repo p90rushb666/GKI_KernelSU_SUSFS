@@ -93,7 +93,7 @@
 
 > **本仓库不再产出管理器 APK。** 官方 CI 的管理器包版本落后于内核、体积 20 MB 左右，
 > 对刷机没有任何作用，因此相关 job 已移除。管理器请从
-> [SukiSU-Nova 发布页](https://git.zako.shirkneko.top:20004/shirkneko/SukiSU/releases) 自取最新版。
+> [SukiSU-Nova 发布页](https://git.nya.shirkneko.top:20003/shirkneko/SukiSU/releases) 自取最新版。
 
 本地归档命名规则（构建时间精确到分钟 + 上游提交前 7 位）：
 
@@ -271,10 +271,10 @@ OTA 会覆盖 `boot` 分区，重刷本内核即可，数据不受影响。
 ## 十、致谢
 
 - [WildKernels/GKI_KernelSU_SUSFS](https://github.com/WildKernels/GKI_KernelSU_SUSFS) —— 构建链
-- [SukiSU-Nova](https://git.zako.shirkneko.top:20004/shirkneko/SukiSU) —— 根方案
+- [SukiSU-Nova](https://git.nya.shirkneko.top:20003/shirkneko/SukiSU) —— 根方案
 - [simonpunk/susfs4ksu](https://gitlab.com/simonpunk/susfs4ksu) —— SUSFS
 - [vc-teahouse/Baseband-guard](https://github.com/vc-teahouse/Baseband-guard) —— BBG
-- [bmax121/KernelPatch](https://github.com/bmax121/KernelPatch) 与 [SukiSU_KernelPatch_patch](https://git.zako.shirkneko.top:20004/shirkneko/SukiSU_KernelPatch_patch) —— KPM
+- [bmax121/KernelPatch](https://github.com/bmax121/KernelPatch) 与 [SukiSU_KernelPatch_patch](https://git.nya.shirkneko.top:20003/shirkneko/SukiSU_KernelPatch_patch) —— KPM
 - [maxsteeel/nomount](https://github.com/maxsteeel/nomount) —— NoMount
 
 ---

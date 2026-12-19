@@ -561,7 +561,7 @@ jobs:
           # must validate the .ko set, and the real hashes go into the report.
           # Fill KP*_SHA256 to enforce an exact binary for a given release.
           KP_VERSION: 'kpm-ci (rolling)'
-          KP_SRC: 'https://git.zako.shirkneko.top:20004/shirkneko/SukiSU_KernelPatch_patch/releases/download/kpm-ci'
+          KP_SRC: 'https://git.nya.shirkneko.top:20003/shirkneko/SukiSU_KernelPatch_patch/releases/download/kpm-ci'
           KPIMG_SHA256: ''
           KPTOOLS_SHA256: ''
           KP_SUPERKEY: ${{ secrets.KP_SUPERKEY || 'K80pro-Nova-KPM-2026-8f3a91c4d5e6b7a2' }}
